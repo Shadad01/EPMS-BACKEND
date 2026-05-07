@@ -9,6 +9,10 @@ const departmentSchema = new mongoose.Schema({
   departmentName: {
      type: String,
      required: true
+     },
+     grosssalary: {
+      type: Number,
+      required: true
      }
 });
 
