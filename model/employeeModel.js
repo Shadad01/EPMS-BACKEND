@@ -28,7 +28,7 @@ const employeeSchema = new mongoose.Schema({
   },
   hiredDate: {
     type: Date,
-    default: Date.now
+    required: true
   },
   department: {
     type: mongoose.Schema.Types.ObjectId,
